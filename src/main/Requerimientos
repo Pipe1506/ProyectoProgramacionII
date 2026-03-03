@@ -1,0 +1,23 @@
+Requerimientos
+
+* Como usuario quiero crear un evento con hora, nombre del evento, lugar, número de las boletas,
+fecha y patrocinador.
+
+* Como usuario quiero comprar boletas para un evento, los datos requeridos son: nombre del evento,
+la zona y el número de boletas, nombre del comprador y cédula del comprador. debe permitirme seleccionar
+el método de pago con el cual yo haría el pago, puede ser tarjeta débito, crédito y pse como usuario
+puedo comprar boletas de diferentes zonas pero máximo puedo comprar 10, dentro del registro de la compra
+debe digitar nombre y cédula.
+
+* Como usuario quiero reportar el pago de las boletas reservadas para lo cual debe solicitarme mi número de
+identificación y si existe en el sistema permitirme registrar el número de comprobante con el valor pagado,
+si el valor concuerda las boletas se deben asignar al comprador. Las boletas deben mantenerse reservadas por
+24 horas, si en este tiempo no se registra el pago las boletas quedan disponibles de nuevo
+
+* Como usuario quisiera ver el listado de las compras de las boletas de los eventos que he comprado y ver el
+estado, donde se vea el nombre, número de boletas, ubicaciones de las boletas, el valor que se debe pagar y el
+estado, el estado puede ser reservado, pagado o cancelado por no pago, ordenadas por el más reciente (con
+fechas de los eventos).
+
+* Como usuario quisiera ver la lista de los eventos disponibles, con los datos: fecha del evento, nombre del
+evento y boletas disponibles por localidad y desde allí poderme redirigir a la pantalla de reserva.
