@@ -1,4 +1,4 @@
-package com.proyecto.gestion;
+package gestion;
 
 import dto.Evento;
 import persistencia.EventoDAO;

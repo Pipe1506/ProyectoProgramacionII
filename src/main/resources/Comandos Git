@@ -7,7 +7,7 @@ ADIONAR CAMBIOS
     $ git add .
 
 RESPALDAR LOS CAMBIOS REPOSITORIO LOCAL
-    $ git commit - m "Este es el mensaje del commit"
+    $ git commit -m "Este es el mensaje del commit"
 
 VERIFICAR LOS COMMIT
     $ git log
