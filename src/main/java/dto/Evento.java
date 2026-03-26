@@ -17,9 +17,10 @@ public class Evento {
     private String hora;
     private String lugar;
     private String patrocinador;
+    private double valorBase;
     private int totalBoletas;
 
-    private List<com.proyecto.dto.Seccion> secciones = new ArrayList<>();
+    private List<Seccion> secciones = new ArrayList<>();
 
     public boolean esEventoVigente() {
         return fecha.isAfter(LocalDate.now());
